@@ -1,0 +1,17 @@
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+[phases.install]
+cmds = [
+  "cd 'Learning English Intergrate AI/Frontend'",
+  "npm ci"
+]
+
+[phases.build]
+cmds = [
+  "cd 'Learning English Intergrate AI/Frontend'",
+  "npm run build"
+]
+
+[start]
+cmd = "cd 'Learning English Intergrate AI/Frontend' && npm run start"

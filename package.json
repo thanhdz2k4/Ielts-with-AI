@@ -1,0 +1,16 @@
+{
+  "name": "ielts-with-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IELTS Learning Platform with AI - Monorepo",
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "install": "cd 'Learning English Intergrate AI/Frontend' && npm ci",
+    "build": "cd 'Learning English Intergrate AI/Frontend' && npm run build",
+    "start": "cd 'Learning English Intergrate AI/Frontend' && npm run start",
+    "dev": "cd 'Learning English Intergrate AI/Frontend' && npm run dev"
+  }
+}

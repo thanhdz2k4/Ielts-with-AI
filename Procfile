@@ -1,0 +1,1 @@
+web: cd 'Learning English Intergrate AI/Frontend' && npm run start
